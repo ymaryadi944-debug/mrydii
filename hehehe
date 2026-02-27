@@ -1,0 +1,43 @@
+!DOCTYPE html>
+<html>
+<head>
+  <title>System Scan</title>
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 100px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Scanning Device...</h1>
+<p id="status">Initializing...</p>
+
+<script>
+  let text = document.getElementById("status");
+  let messages = [
+    "Checking memes folder...",
+    "Analyzing selfie quality...",
+    "Detecting face...",
+    "Finalizing scan..."
+  ];
+
+  let i = 0;
+
+  let interval = setInterval(() => {
+    if (i < messages.length) {
+      text.innerText = messages[i];
+      i++;
+    } else {
+      clearInterval(interval);
+      text.innerText = "gw bakalh lebih kejam dri ini kalo lu ga berenti salam@maryadi.";
+    }
+  }, 1500);
+</script>
+
+</body>
+</html>
